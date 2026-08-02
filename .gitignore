@@ -1,0 +1,26 @@
+# Input bundle (the handoff package): the pristine reference snapshot.
+/handoff/
+
+# Build products
+/build/
+/cmake-build-*/
+
+# Experiment inputs: data graphs, query sets, built indexes (large, binary).
+/data/
+*.idx
+
+# Generated benchmark/experiment outputs. Curated result CSVs are committed
+# under benchmarks/ instead.
+/results/
+/tmp/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local build artifacts / evidence binaries (rebuildable; hashes recorded in
+# benchmarks/*/summary.json).
+/benchmarks/slap-*
+/logs/
+/logs_v2/
+/.baseline/
